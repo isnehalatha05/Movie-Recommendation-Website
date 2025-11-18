@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Movie Recommendation System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>🎬 Movie Recommendation System</h1>
+        <form method="POST" class="input-box">
+            <input type="text" name="movie" placeholder="Enter a movie title..." required>
+            <button type="submit">Recommend</button>
+        </form>
+    </div>
+</body>
+</html>

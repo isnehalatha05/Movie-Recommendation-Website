@@ -1,0 +1,111 @@
+movieId,title,genres
+20001,3 Idiots (2009),Comedy|Drama
+20002,Dangal (2016),Drama|Sport
+20003,PK (2014),Comedy|Drama|Fantasy
+20004,Taare Zameen Par (2007),Drama|Family
+20005,Lagaan (2001),Drama|Sport
+20006,Kabir Singh (2019),Romance|Drama
+20007,Bajrangi Bhaijaan (2015),Adventure|Drama
+20008,Sanju (2018),Biography|Drama
+20009,Padmaavat (2018),Drama|History
+20010,Tanhaji (2020),Action|History
+20011,Andhadhun (2018),Thriller|Mystery
+20012,Drishyam (2015),Crime|Thriller
+20013,Drishyam 2 (2022),Crime|Thriller
+20014,Article 15 (2019),Crime|Drama
+20015,Super 30 (2019),Biography|Drama
+20016,Stree (2018),Comedy|Horror
+20017,Badla (2019),Thriller|Crime
+20018,Airlift (2016),Drama|History
+20019,Special 26 (2013),Crime|Drama
+20020,Baby (2015),Action|Thriller
+20021,Raat Akeli Hai (2020),Crime|Thriller
+20022,Raazi (2018),Thriller|Drama
+20023,Barfi (2012),Drama|Romance
+20024,Yeh Jawaani Hai Deewani (2013),Romance|Drama
+20025,Zindagi Na Milegi Dobara (2011),Drama|Adventure
+20026,Dil Chahta Hai (2001),Drama|Romance
+20027,Kai Po Che (2013),Drama|Sport
+20028,Chhichhore (2019),Comedy|Drama
+20029,MS Dhoni: The Untold Story (2016),Sport|Biography
+20030,Bhool Bhulaiyaa (2007),Comedy|Horror
+20031,OMG Oh My God (2012),Comedy|Drama
+20032,Kahaani (2012),Thriller|Mystery
+20033,Hera Pheri (2000),Comedy
+20034,Bhool Bhulaiyaa 2 (2022),Comedy|Horror
+20035,Don (2006),Action|Thriller
+20036,Zanjeer (1973),Action|Drama
+20037,Sholay (1975),Action|Adventure
+20038,Mughal-e-Azam (1960),Drama|History
+20039,Gully Boy (2019),Drama|Music
+20040,Rockstar (2011),Drama|Romance
+20041,Haider (2014),Drama|Thriller
+20042,Singham (2011),Action|Drama
+20043,Simmba (2018),Action|Masala
+20044,Sooryavanshi (2021),Action|Thriller
+20045,War (2019),Action|Thriller
+20046,Dhoom (2004),Action|Thriller
+20047,Dhoom 2 (2006),Action|Thriller
+20048,Dhoom 3 (2013),Action|Thriller
+20049,Ek Villain (2014),Thriller|Romance
+20050,Aashiqui 2 (2013),Romance|Drama
+20051,Khoobsurat (2014),Romance|Comedy
+20052,Badri Ki Dulhania (2017),Comedy|Romance
+20053,Hum Saath Saath Hain (1999),Drama|Family
+20054,Hum Aapke Hain Koun (1994),Family|Drama
+20055,Kabhi Khushi Kabhie Gham (2001),Family|Drama
+20056,Koi Mil Gaya (2003),Sci-Fi|Drama
+20057,Krrish (2006),Action|Sci-Fi
+20058,Krrish 3 (2013),Action|Sci-Fi
+20059,Gangubai Kathiawadi (2022),Drama|Crime
+20060,Neerja (2016),Biography|Drama
+21001,RRR (2022),Action|Drama
+21002,Baahubali: The Beginning (2015),Action|Drama
+21003,Baahubali 2: The Conclusion (2017),Action|Drama
+21004,Pushpa: The Rise (2021),Action|Crime
+21005,Sye Raa Narasimha Reddy (2019),History|Action
+21006,Chatrapathi (2005),Action|Drama
+21007,Magadheera (2009),Action|Fantasy
+21008,Arjun Reddy (2017),Romance|Drama
+21009,Jersey (2019),Sport|Drama
+21010,Eega (2012),Fantasy|Action
+21011,Arya (2004),Romance|Drama
+21012,Arya 2 (2009),Romance|Drama
+21013,Bharat Ane Nenu (2018),Drama|Political
+21014,Janatha Garage (2016),Action|Drama
+21015,Temper (2015),Action|Drama
+21016,Attarintiki Daredi (2013),Comedy|Drama
+21017,Ala Vaikunthapurramuloo (2020),Drama|Comedy
+21018,Tholi Prema (1998),Romance|Drama
+21019,Geetha Govindam (2018),Romance|Comedy
+21020,Agent Sai Srinivas Athreya (2019),Thriller|Mystery
+21021,Kshanam (2016),Thriller|Mystery
+21022,HIT (2020),Thriller|Crime
+21023,Mahanati (2018),Biography|Drama
+21024,Shyam Singha Roy (2021),Drama|Fantasy
+21025,Sarileru Neekevvaru (2020),Action|Comedy
+21026,Dookudu (2011),Action|Comedy
+21027,Khaleja (2010),Drama|Fantasy
+21028,Gabbar Singh (2012),Action|Comedy
+21029,Rangasthalam (2018),Action|Drama
+21030,KGF Chapter 1 (2018),Action|Drama
+23001,Drishyam (2013),Crime|Drama
+23002,Drishyam 2 (2021),Drama|Thriller
+23003,Kumbalangi Nights (2019),Drama
+23004,Bangalore Days (2014),Comedy|Drama
+23005,Uyare (2019),Drama
+23006,Premam (2015),Romance|Drama
+23007,Charlie (2015),Drama|Romance
+23008,Lucifer (2019),Action|Drama
+23009,Kurup (2021),Biography|Crime
+23010,Take Off (2017),Drama|Thriller
+24001,KGF Chapter 1 (2018),Action|Drama
+24002,KGF Chapter 2 (2022),Action|Drama
+24003,Robert (2021),Action|Thriller
+24004,Avane Srimannarayana (2019),Comedy|Adventure
+24005,Dia (2020),Romance|Drama
+24006,Kirik Party (2016),Comedy|Drama
+24007,RangiTaranga (2015),Mystery|Thriller
+24008,Bell Bottom (2019),Crime|Comedy
+24009,Lucia (2013),Fantasy|Thriller
+24010,Ugramm (2014),Action|Drama

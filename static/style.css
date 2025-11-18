@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #f7f2ff, #e6d9ff); 
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+}
+
+.container {
+    width: 450px;
+    margin: 70px auto;
+    padding: 35px;
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(12px);
+    border-radius: 25px;
+    box-shadow: 0px 12px 35px rgba(180, 160, 255, 0.25); 
+    text-align: center;
+    animation: fadeIn 0.7s ease-in-out;
+}
+
+h1 {
+    color: #9e72ff; 
+    font-size: 28px;
+    margin-bottom: 16px;
+    font-weight: 600;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.input-box {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 13px;
+    border: 2px solid #cbb5ff; 
+    border-radius: 14px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.25s;
+    background: rgba(255, 255, 255, 0.9);
+}
+
+input:focus {
+    border-color: #9e72ff;
+    box-shadow: 0 0 10px rgba(158, 114, 255, 0.35);
+}
+
+button {
+    padding: 12px 16px;
+    background-color: #b79bff; 
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+    font-weight: 500;
+}
+
+button:hover {
+    background-color: #9e72ff;
+    transform: scale(1.05);
+}
+
+
+.result-box {
+    margin-top: 25px;
+    background: rgba(240, 230, 255, 0.85); 
+    padding: 20px;
+    border-radius: 18px;
+    border: 1px solid #d9c8ff;
+    box-shadow: 0px 4px 15px rgba(170, 150, 240, 0.2);
+}
+
+.result-box h3 {
+    color: #8c5fff;
+    margin-bottom: 12px;
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+li {
+    background: rgba(225, 210, 255, 0.9);
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 12px;
+    color: #6a3ccf;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+li:hover {
+    transform: scale(1.03);
+    background: rgba(210, 190, 255, 0.9);
+}
+
+/* Back button */
+.back-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 1
+}

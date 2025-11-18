@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Recommendations</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Results for "{{ movie }}"</h1>
+
+        {% if recommendations %}
+            <div class="result-box">
+                <h3>Recommended Movies</h3>
+                <ul>
+                {% for r in recommendations %}
+                    <li>{{ r }}</li>
+                {% endfor %}
+                </ul>
+            </div>
+        {% else %}
+            <p class="no-results">❌ No similar movies found or movie not in dataset.</p>
+        {% endif %}
+
+        <a class="back-btn" href="/">⬅ Back</a>
+    </div>
+</body>
+</html>
